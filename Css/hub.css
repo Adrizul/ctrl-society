@@ -515,22 +515,6 @@
   margin-bottom: 1.15rem;
 }
 
-.planet-cta {
-  width: auto;
-  min-width: 280px;
-  padding: 0.88rem 1.8rem;
-  font-size: 0.88rem;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #7b2cbf 0%, #e86a33 100%);
-  border: 1px solid #ff9e44;
-  box-shadow: 0 0 22px rgba(123, 44, 191, 0.35);
-}
-
-.planet-cta:hover {
-  filter: brightness(1.15);
-  box-shadow: 0 0 32px rgba(232, 106, 51, 0.45);
-  transform: translateY(-1px);
-}
 
 /* Botones laterales de navegación */
 .carousel-btn {
@@ -759,12 +743,6 @@
     font-size: 0.95rem;
     padding: 0 0.5rem;
     margin-bottom: 0.9rem;
-  }
-
-  .planet-cta {
-    min-width: 210px;
-    padding: 0.75rem 1.25rem;
-    font-size: 0.8rem;
   }
 }
 
